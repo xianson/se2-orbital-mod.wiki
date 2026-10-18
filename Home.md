@@ -38,7 +38,7 @@ you also get re-entry plasma and hull heating, structural-failure alerts, and bu
 
 ## Links
 
-- Steam Workshop: **[WORKSHOP LINK - to be added]**
+- Steam Workshop: [Orbital Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3822389424)
 - Report a bug or ask a question: [GitHub issues](https://github.com/xianson/se2-orbital-mod/issues) (see
   [Troubleshooting and FAQ](Troubleshooting-and-FAQ#reporting-a-bug) for what to include)
 - The Aerodynamics Mod: [repository](https://github.com/xianson/se2-aerodynamics-mod) ·

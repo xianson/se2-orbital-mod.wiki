@@ -18,7 +18,7 @@ Good to know:
 
 ## 2. Install
 
-1. Subscribe on the Steam Workshop: **[WORKSHOP LINK - to be added]**.
+1. Subscribe on the Steam Workshop: [Orbital Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3822389424).
 2. Add **Orbital Mod** to your world's mod list (for an existing world: Load > the world > Mods).
 3. Optional: also add the Aerodynamics Mod (see [Using with the Aerodynamics Mod](Using-with-the-Aerodynamics-Mod)).
 
